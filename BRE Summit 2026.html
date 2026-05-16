@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>BRE Summit 2026 — Bharat Renewable Energy Summit & Expo</title>
+<template id="__bundler_thumbnail">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+    <rect width="200" height="200" fill="#123B7A"/>
+    <circle cx="100" cy="80" r="22" fill="#F26722"/>
+    <g stroke="#F26722" stroke-width="4" stroke-linecap="round">
+      <line x1="100" y1="44" x2="100" y2="36"/>
+      <line x1="100" y1="124" x2="100" y2="116"/>
+      <line x1="64" y1="80" x2="56" y2="80"/>
+      <line x1="144" y1="80" x2="136" y2="80"/>
+      <line x1="74" y1="54" x2="68" y2="48"/>
+      <line x1="132" y1="106" x2="126" y2="100"/>
+      <line x1="126" y1="54" x2="132" y2="48"/>
+      <line x1="68" y1="106" x2="74" y2="100"/>
+    </g>
+    <rect x="60" y="140" width="80" height="6" rx="3" fill="#2FA36B"/>
+    <rect x="72" y="152" width="56" height="6" rx="3" fill="#2E9BE8"/>
+    <text x="100" y="184" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffffff">BRE 2026</text>
+  </svg>
+</template>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --navy: #123B7A;
+    --navy-deep: #0A2552;
+    --green: #2FA36B;
+    --orange: #F26722;
+    --eblue: #2E9BE8;
+    --teal: #35C3D6;
+    --bg: #F7F6F2;
+    --ink: #222222;
+    --ink-soft: #5b5d63;
+    --line: rgba(18, 59, 122, 0.12);
+    --line-strong: rgba(18, 59, 122, 0.22);
+    --glass: rgba(255,255,255,0.55);
+    --glass-strong: rgba(255,255,255,0.75);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  .display { font-family: 'Sora', 'Inter', sans-serif; letter-spacing: -0.02em; }
+  .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+  .eyebrow {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--navy);
+    opacity: 0.75;
+  }
+  .grid-bg {
+    background-image:
+      linear-gradient(to right, rgba(18,59,122,0.06) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(18,59,122,0.06) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+  .noise {
+    position: absolute; inset: 0; pointer-events: none; opacity: 0.35; mix-blend-mode: multiply;
+    background-image: radial-gradient(rgba(18,59,122,0.06) 1px, transparent 1px);
+    background-size: 3px 3px;
+  }
+  .glass {
+    background: var(--glass);
+    backdrop-filter: blur(14px) saturate(120%);
+    -webkit-backdrop-filter: blur(14px) saturate(120%);
+    border: 1px solid rgba(255,255,255,0.7);
+    box-shadow:
+      0 1px 0 rgba(255,255,255,0.9) inset,
+      0 24px 60px -30px rgba(18,59,122,0.30),
+      0 1px 2px rgba(18,59,122,0.06);
+  }
+  .glass-dark {
+    background: linear-gradient(180deg, rgba(10,37,82,0.85), rgba(18,59,122,0.78));
+    backdrop-filter: blur(14px) saturate(140%);
+    -webkit-backdrop-filter: blur(14px) saturate(140%);
+    border: 1px solid rgba(255,255,255,0.10);
+    color: white;
+  }
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 14px 22px;
+    border-radius: 999px;
+    font-family: 'Sora', sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    letter-spacing: 0.01em;
+    cursor: pointer;
+    border: none;
+    transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .btn:hover { transform: translateY(-1px); }
+  .btn-primary {
+    background: linear-gradient(135deg, #F26722 0%, #F58A4E 100%);
+    color: white;
+    box-shadow: 0 10px 30px -10px rgba(242,103,34,0.6);
+  }
+  .btn-primary:hover { box-shadow: 0 14px 36px -10px rgba(242,103,34,0.75); }
+  .btn-ghost {
+    background: rgba(255,255,255,0.45);
+    backdrop-filter: blur(10px);
+    color: var(--navy);
+    border: 1px solid rgba(18,59,122,0.16);
+  }
+  .btn-ghost:hover { background: rgba(255,255,255,0.7); }
+  .btn-dark {
+    background: var(--navy);
+    color: white;
+    box-shadow: 0 8px 22px -8px rgba(18,59,122,0.6);
+  }
+  .btn-line {
+    background: transparent;
+    color: var(--navy);
+    border: 1px solid rgba(18,59,122,0.30);
+  }
+  .btn-line:hover { background: rgba(18,59,122,0.06); }
+
+  .chip {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.6);
+    border: 1px solid rgba(18,59,122,0.12);
+    font-size: 12px;
+    font-family: 'JetBrains Mono', monospace;
+    color: var(--navy);
+  }
+  .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--green); display: inline-block; }
+  .dot.live { box-shadow: 0 0 0 0 rgba(47,163,107,0.7); animation: pulse 1.8s infinite; }
+  @keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(47,163,107,0.7); }
+    100% { box-shadow: 0 0 0 10px rgba(47,163,107,0); }
+  }
+
+  section { position: relative; }
+  .container { max-width: 1320px; margin: 0 auto; padding: 0 32px; }
+  @media (max-width: 720px) { .container { padding: 0 20px; } }
+
+  .h-display {
+    font-family: 'Sora', sans-serif;
+    font-weight: 700;
+    line-height: 0.98;
+    letter-spacing: -0.035em;
+  }
+
+  .energy-line {
+    stroke-dasharray: 4 6;
+    animation: dash 18s linear infinite;
+  }
+  @keyframes dash { to { stroke-dashoffset: -200; } }
+
+  .orbit { animation: spin 80s linear infinite; transform-origin: center; }
+  .orbit-rev { animation: spin 120s linear infinite reverse; transform-origin: center; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  .float-y { animation: floaty 7s ease-in-out infinite; }
+  @keyframes floaty {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+
+  .shimmer {
+    background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.45) 50%, transparent 100%);
+    background-size: 200% 100%;
+    animation: shim 3.5s ease-in-out infinite;
+  }
+  @keyframes shim {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+  }
+
+  .scroll-x {
+    overflow-x: auto;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(18,59,122,0.3) transparent;
+  }
+  .scroll-x::-webkit-scrollbar { height: 6px; }
+  .scroll-x::-webkit-scrollbar-thumb { background: rgba(18,59,122,0.3); border-radius: 3px; }
+
+  /* Section dividers */
+  .divider-mark {
+    display: flex; align-items: center; gap: 14px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(18,59,122,0.55);
+  }
+  .divider-mark::after {
+    content: ''; flex: 1; height: 1px; background: linear-gradient(to right, rgba(18,59,122,0.25), transparent);
+  }
+
+  /* utility */
+  .cluster { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+
+  /* fade-in on scroll */
+  .reveal { opacity: 0; transform: translateY(20px); transition: opacity .9s ease, transform .9s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+
+  /* hide scroll bars on horizontal pavilions */
+  .pavilion-row::-webkit-scrollbar { display: none; }
+  .pavilion-row { scrollbar-width: none; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+<script type="text/babel" src="components/icons.jsx"></script>
+<script type="text/babel" src="components/nav.jsx"></script>
+<script type="text/babel" src="components/hero.jsx"></script>
+<script type="text/babel" src="components/leadership.jsx"></script>
+<script type="text/babel" src="components/ecosystem.jsx"></script>
+<script type="text/babel" src="components/stats.jsx"></script>
+<script type="text/babel" src="components/programme.jsx"></script>
+<script type="text/babel" src="components/exhibition.jsx"></script>
+<script type="text/babel" src="components/networking.jsx"></script>
+<script type="text/babel" src="components/venue.jsx"></script>
+<script type="text/babel" src="components/media.jsx"></script>
+<script type="text/babel" src="components/footer.jsx"></script>
+<script type="text/babel" src="components/tweaks.jsx"></script>
+<script type="text/babel" src="app.jsx"></script>
+</body>
+</html>
